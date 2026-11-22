@@ -18,3 +18,7 @@ peerDependencyRules:
 # the same in 11. Remove this once Keystatic asks for minimatch 11 or newer.
 overrides:
   "@keystatic/core>minimatch": 11.0.8
+  # Keystatic keeps posts exactly as written only up to 2.2.2. From 2.2.3 it writes nested
+  # bold/italic marks differently (*.**env*** becomes *.__env__*). The page looks the same,
+  # but the file changes. Each monthly update: remove this line and run the Keystatic test.
+  "mdast-util-to-markdown": 2.2.2
